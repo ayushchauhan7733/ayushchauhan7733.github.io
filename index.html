@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Chauhan, engineering project leader</title>
+<meta name="description" content="Engineering team lead in wind energy. Project planning, risk and delivery.">
+<style>
+:root{--ink:#17242f;--soft:#52616e;--line:#d5dde3;--blue:#1f4e79;--red:#b3432b;--bg:#f6f8f9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+main,header,footer{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding-top:72px}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
+header p{font-size:20px;max-width:680px;margin:0 0 20px;color:var(--soft)}
+a{color:var(--blue)} a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h2{font-size:28px;margin:72px 0 8px;letter-spacing:-.01em} h3{font-size:18px;margin:36px 0 12px;color:var(--soft)}
+.lead{max-width:680px;margin:0 0 24px}
+.case{background:#fff;border:1px solid var(--line);border-radius:8px;padding:32px;margin-top:56px}
+.case h2{margin-top:0}
+.row{display:grid;grid-template-columns:minmax(150px,260px) 1fr 52px;gap:14px;align-items:center;margin:12px 0}
+.track{background:#e6ecf0;height:22px;border-radius:3px} .track i{display:block;height:100%;background:#9db8d2;border-radius:3px}
+.best i{background:var(--blue)} .best{font-weight:600} .row b{text-align:right}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.item{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.item:hover{border-color:var(--blue)}
+.item img{width:100%;height:130px;object-fit:contain;margin-bottom:14px}
+.item pre{height:130px;margin:0 0 14px;overflow:hidden;font-size:12px;line-height:1.5;background:#eef2f5;padding:10px 12px;border-radius:4px}
+.item strong{font-size:18px;line-height:1.3} .item span{color:var(--soft);font-size:15.5px;margin:6px 0 14px}
+.item code{margin-top:auto;font-size:13px;color:var(--blue)}
+dl{display:grid;grid-template-columns:170px 1fr;gap:10px 24px;margin:16px 0} dt{font-weight:600} dd{margin:0;color:var(--soft)}
+footer{margin-top:72px;padding-top:24px;padding-bottom:56px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:600px){header{padding-top:44px}.case{padding:22px}.row{grid-template-columns:1fr 48px}.row span{grid-column:1/-1}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Ayush Chauhan</h1>
+<p>I lead engineering projects and the people who deliver them. I manage an 18-member team at Siemens Gamesa in Bengaluru, working on offshore wind turbines with colleagues in India and Denmark.</p>
+<a href="https://github.com/ayushchauhan7733">GitHub profile</a>
+</header>
+<main>
+<section class="case">
+<h2>Can we promise 18 December?</h2>
+<p class="lead">In this invented project, the plan seems to have a week to spare. Simulating it shows a 43% chance of finishing on time. I compared two ways to recover, and only one is worth paying for.</p>
+<div class="row"><span>Keep the plan</span><div class="track"><i style="width:43%"></i></div><b>43%</b></div>
+<div class="row"><span>Speed up the software</span><div class="track"><i style="width:44%"></i></div><b>44%</b></div>
+<div class="row best"><span>Ship sensors in two batches</span><div class="track"><i style="width:87%"></i></div><b>87%</b></div>
+<p><a href="https://github.com/ayushchauhan7733/project-management-toolkit/blob/main/example/decision-note.md">Read the decision note</a></p>
+</section>
+<section>
+<h2>Project management, by the question each tool answers</h2>
+<p class="lead">Each one is small, tested and runs on a spreadsheet you could make yourself. For the paperwork side, there is a <a href="https://github.com/ayushchauhan7733/project-management-toolkit">project management toolkit</a> with seven templates and a worked example.</p>
+<h3>Plan</h3>
+<div class="grid">
+<a class="item" href="https://github.com/ayushchauhan7733/schedule-risk-simulator"><img src="img/schedule-risk-simulator.png" alt="Example output of schedule risk simulator" loading="lazy"><strong>Will the plan hold?</strong><span>Three estimates per task become a realistic finish date, plus the tasks that decide it.</span><code>schedule-risk-simulator</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/resource-load-planner"><img src="img/resource-load-planner.png" alt="Example output of resource load planner" loading="lazy"><strong>Who is overloaded, and who can help?</strong><span>Finds the weeks a team is over capacity, and separates work that can move from work that can&#x27;t.</span><code>resource-load-planner</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/project-prioritiser"><img src="img/project-prioritiser.png" alt="Example output of project prioritiser" loading="lazy"><strong>Which projects should we fund?</strong><span>Picks the best set for a budget, then shows which choices would change if priorities did.</span><code>project-prioritiser</code></a>
+</div>
+<h3>Run</h3>
+<div class="grid">
+<a class="item" href="https://github.com/ayushchauhan7733/project-status-report"><img src="img/project-status-report.png" alt="Example output of project status report" loading="lazy"><strong>What does the sponsor need to know?</strong><span>Turns a task list and a risk list into one page on time, cost and what needs attention.</span><code>project-status-report</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/sprint-forecast"><img src="img/sprint-forecast.png" alt="Example output of sprint forecast" loading="lazy"><strong>When will the backlog be finished?</strong><span>Uses the team&#x27;s own history, and counts the work that keeps being added.</span><code>sprint-forecast</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/supplier-scorecard"><img src="img/supplier-scorecard.png" alt="Example output of supplier scorecard" loading="lazy"><strong>Which supplier needs a call?</strong><span>Rates delivery and quality, and flags suppliers that are getting worse.</span><code>supplier-scorecard</code></a>
+</div>
+</section>
+<section>
+<h2>Wind engineering, from first measurement to certificate</h2>
+<p class="lead">My own field. The projects follow the order of a real one, and later ones use results from earlier ones. The <a href="example-loads-report.html">example loads report</a> shows where they end up.</p>
+<h3>Before the wind farm is built</h3>
+<div class="grid">
+<a class="item" href="https://github.com/ayushchauhan7733/wind-resource-assessment"><img src="img/wind-resource-assessment.png" alt="Example output of wind resource assessment" loading="lazy"><strong>How windy is the site, really?</strong><span>Cleans mast data, raises it to hub height and corrects an unusual year to the long term.</span><code>wind-resource-assessment</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/wind-farm-micrositing"><img src="img/wind-farm-micrositing.png" alt="Example output of wind farm micrositing" loading="lazy"><strong>Where should each turbine stand?</strong><span>Moves turbines to cut the energy they lose to each other&#x27;s wakes.</span><code>wind-farm-micrositing</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/wind-energy-calculator"><img src="img/wind-energy-calculator.png" alt="Example output of wind energy calculator" loading="lazy"><strong>How much energy, and how sure are we?</strong><span>Gives yearly energy after losses, with P50, P75 and P90.</span><code>wind-energy-calculator</code></a>
+</div>
+<h3>Loads and certification</h3>
+<div class="grid">
+<a class="item" href="https://github.com/ayushchauhan7733/turbine-load-assessment"><img src="img/turbine-load-assessment.png" alt="Example output of turbine load assessment" loading="lazy"><strong>Is this turbine strong enough for this site?</strong><span>Checks extreme loads, fatigue loads and turbulence against the design.</span><code>turbine-load-assessment</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/load-validation"><img src="img/load-validation.png" alt="Example output of load validation" loading="lazy"><strong>Can we trust the simulation?</strong><span>Compares it with measurements at each wind speed, and says when the data can&#x27;t tell.</span><code>load-validation</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/fatigue-load-calculator"><img src="img/fatigue-load-calculator.png" alt="Example output of fatigue load calculator" loading="lazy"><strong>Which loads wear a turbine out?</strong><span>Counts load cycles and reduces them to one comparable number.</span><code>fatigue-load-calculator</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/loads-report-builder"><img src="img/loads-report-builder.png" alt="Example output of loads report builder" loading="lazy"><strong>Are the report&#x27;s numbers up to date?</strong><span>Writes reports straight from result files, and refuses if anything is missing.</span><code>loads-report-builder</code></a>
+<a class="item" href="https://github.com/ayushchauhan7733/certification-toolkit"><pre>2 of 8 requirements are ready
+
+READY  R01 Design basis
+OPEN   R02 Load cases
+OPEN   R03 Loads reported
+OPEN   R04 Model validated</pre><strong>What still stops us submitting?</strong><span>Document templates, and a checker for missing, outdated or unapproved evidence.</span><code>certification-toolkit</code></a>
+</div>
+</section>
+<section>
+<h2>Experience</h2>
+<dl>
+<dt>2022 to now</dt><dd>Siemens Gamesa. Team lead for offshore wind turbine loads, with certification projects for Japan and Korea.</dd>
+<dt>2019 to 2022</dt><dd>GE Renewable Energy. Turbine loads, operability and controller tuning.</dd>
+<dt>2016 to 2019</dt><dd>IL&amp;FS Engineering. Bridge design and construction approvals.</dd>
+<dt>Awards</dt><dd>Technology Excellence, Team Impact and Customer Satisfaction (Siemens Gamesa). Lead with Transparency (GE).</dd>
+<dt>Education</dt><dd>M.Tech, Thapar. B.Tech, KIET. Working towards the PMP.</dd>
+</dl>
+</section>
+</main>
+<footer>The projects here are personal, built with the help of AI tools. They use invented data and contain nothing from any employer.</footer>
+</body>
+</html>
